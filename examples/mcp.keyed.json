@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "deadbrands": {
+      "type": "http",
+      "url": "https://mcp.deadbrands.co/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DEADBRANDS_API_KEY}"
+      }
+    }
+  }
+}
